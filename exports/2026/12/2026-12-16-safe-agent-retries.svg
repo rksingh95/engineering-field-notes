@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">AI agents: safe retries</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">A lost refund response is not evidence that the payment operation failed.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Retry the request, not the side effect.</text>
+  <rect x="70" y="203" width="880" height="705" rx="13" fill="#F6F8FB" stroke="#B4C4D5" stroke-width="2" />
+  <text x="510.0" y="255.36" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle">WITHOUT IDEMPOTENCY</text>
+  <rect x="125" y="300" width="770" height="125" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="510.0" y="352.9" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="middle">Refund €49 succeeds</text>
+  <text x="510.0" y="397.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Response is lost</text>
+  <rect x="125" y="487" width="770" height="125" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="510.0" y="539.9" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="middle">Agent retries refund</text>
+  <text x="510.0" y="584.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">No stable operation ID</text>
+  <rect x="125" y="685" width="770" height="153" rx="13" fill="#FFF1F2" stroke="#DDA6AF" stroke-width="2" />
+  <text x="510.0" y="753.26" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="39" font-weight="700" text-anchor="middle">Duplicate refund: €98 total</text>
+  <text x="510.0" y="798.68" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Possible outcome</text>
+  <polyline points="510.0,425 510.0,487" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="510.0,487 502.0,473 518.0,473" fill="#52657B" />
+  <polyline points="510.0,612 510.0,685" fill="none" stroke="#A82C3E" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="510.0,685 502.0,671 518.0,671" fill="#A82C3E" />
+  <rect x="970" y="203" width="880" height="705" rx="13" fill="#F6F8FB" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1410.0" y="255.36" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle">WITH IDEMPOTENCY</text>
+  <rect x="1025" y="300" width="770" height="125" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1410.0" y="352.9" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="middle">Refund €49 succeeds</text>
+  <text x="1410.0" y="397.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Response is lost</text>
+  <rect x="1025" y="487" width="770" height="125" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1410.0" y="539.9" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="middle">Agent retries refund</text>
+  <text x="1410.0" y="584.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Same operation ID: refund-42</text>
+  <rect x="1025" y="685" width="770" height="153" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="1410.0" y="753.26" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="39" font-weight="700" text-anchor="middle">Original result: €49 total</text>
+  <text x="1410.0" y="798.68" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Same logical operation recognized</text>
+  <polyline points="1410.0,425 1410.0,487" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1410.0,487 1402.0,473 1418.0,473" fill="#52657B" />
+  <polyline points="1410.0,612 1410.0,685" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1410.0,685 1402.0,671 1418.0,671" fill="#17754B" />
+</svg>

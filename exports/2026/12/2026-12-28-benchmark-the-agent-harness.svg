@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Same model. Different harness.</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Controlled experiment — compare outcomes with fixed evaluation conditions.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Improve the harness with evidence before upgrading the model.</text>
+  <rect x="600" y="213" width="720" height="126" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="960.0" y="266.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Shared experimental controls</text>
+  <text x="960.0" y="310.34" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Same model, dataset and tool environment</text>
+  <rect x="70" y="525" width="880" height="145" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="510.0" y="588.42" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle">Baseline harness</text>
+  <text x="510.0" y="634.52" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle">Existing context policy</text>
+  <polyline points="960.0,339 960,430 510,430 510.0,525" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="510.0,525 502.0,511 518.0,511" fill="#52657B" />
+  <rect x="970" y="525" width="880" height="145" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="1410.0" y="588.42" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle">Candidate harness</text>
+  <text x="1410.0" y="634.52" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle">Change only context policy</text>
+  <polyline points="960.0,339 960,430 1410,430 1410.0,525" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1410.0,525 1402.0,511 1418.0,511" fill="#52657B" />
+  <rect x="500" y="788" width="920" height="137" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="960.0" y="847.58" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="middle">Independent evaluation</text>
+  <text x="960.0" y="892.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Correctness · cost · latency · reliability</text>
+  <polyline points="510.0,670 510,730 700,730 700.0,788.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="700.0,788.0 692.0,774.0 708.0,774.0" fill="#52657B" />
+  <polyline points="1410.0,670 1410,730 1220,730 1220.0,788.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1220.0,788.0 1212.0,774.0 1228.0,774.0" fill="#52657B" />
+</svg>

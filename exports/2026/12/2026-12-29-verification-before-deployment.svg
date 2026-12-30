@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Verify critical invariants before deployment</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Illustrative release pipeline — a passing test suite is not the final gate.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Code generation proposes; independent verification builds trust.</text>
+  <rect x="70" y="310" width="395" height="168" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="267.5" y="363.72" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle">AI-generated</text>
+  <text x="267.5" y="405.72" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle">implementation</text>
+  <text x="267.5" y="448.5" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Payment workflow</text>
+  <rect x="525" y="310" width="395" height="168" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="722.5" y="384.72" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle">Functional tests</text>
+  <text x="722.5" y="427.5" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">PASS in this example</text>
+  <rect x="980" y="310" width="395" height="168" rx="13" fill="#FFF1F2" stroke="#DDA6AF" stroke-width="2" />
+  <text x="1177.5" y="384.72" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle">Invariant check</text>
+  <text x="1177.5" y="427.5" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Duplicate payment found</text>
+  <polyline points="465,394.0 525,394.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="525,394.0 511,402.0 511,386.0" fill="#52657B" />
+  <polyline points="920,394.0 980,394.0" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="980,394.0 966,402.0 966,386.0" fill="#17754B" />
+  <rect x="1435" y="310" width="415" height="168" rx="13" fill="#F6F8FB" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1642.5" y="384.72" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle">Release approval</text>
+  <text x="1642.5" y="427.5" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">NOT REACHED</text>
+  <rect x="980" y="680" width="395" height="142" rx="13" fill="#FFF1F2" stroke="#DDA6AF" stroke-width="2" />
+  <text x="1177.5" y="741.72" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="700" text-anchor="middle">× BLOCK RELEASE</text>
+  <text x="1177.5" y="784.5" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Remediate and re-verify</text>
+  <polyline points="1177.5,478 1177.5,680" fill="none" stroke="#A82C3E" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1177.5,680 1169.5,666 1185.5,666" fill="#A82C3E" />
+  <text x="70" y="626.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start">Tests check exercised cases.</text>
+  <text x="70" y="694.18" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start">An invariant describes a required property.</text>
+  <text x="70" y="757.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start">Proofs depend on the modeled assumptions.</text>
+  <text x="1645.0" y="537.68" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">No bypass path</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Route decisions to the right workflow</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Illustrative activity flow — use the least complex path that meets requirements.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Reason when necessary; execute deterministically when appropriate.</text>
+  <rect x="665" y="218" width="590" height="110" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="960.0" y="263.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Customer request</text>
+  <text x="960.0" y="307.34" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Order status, complaint or unclear intent</text>
+  <rect x="615" y="390" width="690" height="120" rx="13" fill="#FFF7E6" stroke="#D8C080" stroke-width="2" />
+  <text x="960.0" y="440.56" fill="#956313" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Route by intent + evidence</text>
+  <text x="960.0" y="484.34" fill="#956313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Rules or calibrated classifier</text>
+  <polyline points="960.0,328 960.0,390" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="960.0,390 952.0,376 968.0,376" fill="#52657B" />
+  <rect x="70" y="730" width="530" height="134" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="335.0" y="787.56" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Deterministic workflow</text>
+  <text x="335.0" y="831.34" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Known routine request</text>
+  <polyline points="960.0,510 960,620 335,620 335.0,730" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="335.0,730 327.0,716 343.0,716" fill="#17754B" />
+  <text x="335.0" y="683.18" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Routine</text>
+  <rect x="695" y="730" width="530" height="134" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="960.0" y="787.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Reasoning LLM</text>
+  <text x="960.0" y="831.34" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Complex analysis needed</text>
+  <polyline points="960.0,510 960.0,730" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="960.0,730 952.0,716 968.0,716" fill="#52657B" />
+  <text x="960.0" y="683.18" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Complex</text>
+  <rect x="1320" y="730" width="530" height="134" rx="13" fill="#FFF7E6" stroke="#D8C080" stroke-width="2" />
+  <text x="1585.0" y="787.56" fill="#956313" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Human review</text>
+  <text x="1585.0" y="831.34" fill="#956313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Uncertain or high-risk</text>
+  <polyline points="960.0,510 960,620 1585,620 1585.0,730" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1585.0,730 1577.0,716 1593.0,716" fill="#52657B" />
+  <text x="1585.0" y="683.18" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Uncertain</text>
+</svg>

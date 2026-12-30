@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Recover the workflow, not the failed Pod</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">State and infrastructure topology — preserve workflow progress outside compute.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Make state durable, execution replaceable, and side effects idempotent.</text>
+  <rect x="70" y="278" width="500" height="140" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="320.0" y="338.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Worker / Pod A</text>
+  <text x="320.0" y="382.34" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Agent thread: order-4821</text>
+  <rect x="710" y="278" width="500" height="140" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="960.0" y="338.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Durable checkpoint</text>
+  <text x="960.0" y="382.34" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Thread state outside Pods</text>
+  <rect x="1350" y="278" width="500" height="140" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="1600.0" y="338.56" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Replacement Pod B</text>
+  <text x="1600.0" y="382.34" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Resume same thread</text>
+  <polyline points="570,348.0 710,348.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="710,348.0 696,356.0 696,340.0" fill="#52657B" />
+  <polyline points="1210,348.0 1350,348.0" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1350,348.0 1336,356.0 1336,340.0" fill="#17754B" />
+  <text x="638.0" y="271.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Persist</text>
+  <text x="1280.0" y="271.82" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Restore</text>
+  <rect x="70" y="610" width="500" height="155" rx="13" fill="#FFF1F2" stroke="#DDA6AF" stroke-width="2" />
+  <text x="320.0" y="678.06" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Pod A fails</text>
+  <text x="320.0" y="721.84" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Execution stops</text>
+  <polyline points="320.0,418 320.0,610" fill="none" stroke="#A82C3E" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="320.0,610 312.0,596 328.0,596" fill="#A82C3E" />
+  <rect x="1350" y="565" width="500" height="145" rx="13" fill="#FFF7E6" stroke="#D8C080" stroke-width="2" />
+  <text x="1600.0" y="628.06" fill="#956313" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Idempotent operation</text>
+  <text x="1600.0" y="671.84" fill="#956313" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Reuse stable operation ID</text>
+  <polyline points="1600.0,418 1600.0,565" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1600.0,565 1592.0,551 1608.0,551" fill="#17754B" />
+  <rect x="1350" y="780" width="500" height="140" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="1600.0" y="840.56" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">External service</text>
+  <text x="1600.0" y="884.34" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">One intended side effect*</text>
+  <polyline points="1600.0,710 1600.0,780" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1600.0,780 1592.0,766 1608.0,766" fill="#17754B" />
+  <text x="70" y="869.52" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" text-anchor="start">*Requires a correct service-side idempotency contract.</text>
+  <text x="70" y="906.66" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start">Checkpoint recovery alone does not ensure exactly-once execution.</text>
+</svg>

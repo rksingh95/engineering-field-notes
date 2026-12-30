@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Keep enforcement outside the agent</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Trust boundary — two proposed actions, independently authorized.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Let the agent propose; independent policy determines what executes.</text>
+  <rect x="633" y="215" width="650" height="685" rx="13" fill="#F6F8FB" stroke="#B4C4D5" stroke-width="2" stroke-dasharray="8 7" />
+  <text x="955.0" y="263.68" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle">EXTERNAL POLICY ENFORCEMENT</text>
+  <rect x="70" y="320" width="480" height="145" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="310.0" y="382.88" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">Run tests</text>
+  <text x="310.0" y="425.5" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Coding agent · sandbox</text>
+  <rect x="660" y="320" width="596" height="145" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="958.0" y="383.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Check policy</text>
+  <text x="958.0" y="426.84" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Allowed test operation</text>
+  <rect x="1370" y="320" width="480" height="145" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="1610.0" y="383.06" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Execute tests</text>
+  <text x="1610.0" y="426.84" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Isolated environment</text>
+  <polyline points="550,392.5 660,392.5" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="660,392.5 646,400.5 646,384.5" fill="#52657B" />
+  <polyline points="1256,392.5 1370,392.5" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1370,392.5 1356,400.5 1356,384.5" fill="#17754B" />
+  <rect x="70" y="620" width="480" height="145" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="310.0" y="682.88" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle">Modify production</text>
+  <text x="310.0" y="725.5" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Coding agent · requested change</text>
+  <rect x="660" y="620" width="596" height="145" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="958.0" y="683.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Check policy</text>
+  <text x="958.0" y="726.84" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">Production scope absent</text>
+  <rect x="1370" y="620" width="480" height="145" rx="13" fill="#FFF1F2" stroke="#DDA6AF" stroke-width="2" />
+  <text x="1610.0" y="683.06" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">× BLOCKED</text>
+  <text x="1610.0" y="726.84" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="400" text-anchor="middle">No protected call</text>
+  <polyline points="550,692.5 660,692.5" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="660,692.5 646,700.5 646,684.5" fill="#52657B" />
+  <polyline points="1256,692.5 1370,692.5" fill="none" stroke="#A82C3E" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1370,692.5 1356,700.5 1356,684.5" fill="#A82C3E" />
+  <text x="70" y="901.02" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" text-anchor="start">Enforce permissions, approval requirements, budgets and auditability outside model control.</text>
+</svg>

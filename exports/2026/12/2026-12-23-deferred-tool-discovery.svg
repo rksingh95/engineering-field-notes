@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Selective MCP tool exposure</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Data flow — load relevant tool definitions, then authorize actual execution.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Expose the right capabilities at the right moment.</text>
+  <rect x="65" y="327" width="330" height="153" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="230.0" y="394.54" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Host</text>
+  <text x="230.0" y="435.32" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Track order #4821</text>
+  <rect x="430" y="327" width="330" height="153" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="595.0" y="394.54" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Scoped catalog</text>
+  <text x="595.0" y="435.32" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Permitted tool metadata</text>
+  <rect x="795" y="327" width="330" height="153" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="960.0" y="394.54" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Relevance filter</text>
+  <text x="960.0" y="435.32" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Select shipment status</text>
+  <rect x="1160" y="327" width="330" height="153" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1325.0" y="394.54" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Model context</text>
+  <text x="1325.0" y="435.32" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">One relevant schema</text>
+  <rect x="1525" y="327" width="330" height="153" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1690.0" y="394.54" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Runtime gate</text>
+  <text x="1690.0" y="435.32" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Authorize tool call</text>
+  <polyline points="395,403.5 430,403.5" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="430,403.5 416,411.5 416,395.5" fill="#52657B" />
+  <polyline points="760,403.5 795,403.5" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="795,403.5 781,411.5 781,395.5" fill="#52657B" />
+  <polyline points="1125,403.5 1160,403.5" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1160,403.5 1146,411.5 1146,395.5" fill="#17754B" />
+  <polyline points="1490,403.5 1525,403.5" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1525,403.5 1511,411.5 1511,395.5" fill="#17754B" />
+  <rect x="430" y="575" width="710" height="256" rx="13" fill="#F6F8FB" stroke="#B4C4D5" stroke-width="2" />
+  <text x="457" y="621.52" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start">Illustrative available tool catalog</text>
+  <text x="457" y="682.18" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="start">shipment_status  •  selected</text>
+  <text x="457" y="732.18" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start">payment_information  •  not loaded</text>
+  <text x="457" y="782.18" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="start">inventory_search  •  not loaded</text>
+  <rect x="1525" y="669" width="330" height="128" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="1690.0" y="723.04" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Shipment tool</text>
+  <text x="1690.0" y="765.5" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Only if authorized</text>
+  <polyline points="1690.0,480 1690.0,669" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1690.0,669 1682.0,655 1698.0,655" fill="#17754B" />
+  <text x="1690.0" y="582.5" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Allowed request</text>
+</svg>

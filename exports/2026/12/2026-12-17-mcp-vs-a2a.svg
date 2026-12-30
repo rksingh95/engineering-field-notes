@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">MCP vs. A2A</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Illustrative shipment investigation — a sequence of protocol interactions.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Use A2A for agent collaboration and MCP for external capabilities.</text>
+  <rect x="35" y="220" width="330" height="112" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="200.0" y="267.04" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Customer</text>
+  <text x="200.0" y="307.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">User</text>
+  <polyline points="200.0,332.0 200.0,916.0" fill="none" stroke="#B4C4D5" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <rect x="415" y="220" width="330" height="112" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="580.0" y="267.04" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Support agent</text>
+  <text x="580.0" y="307.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">A2A client</text>
+  <polyline points="580.0,332.0 580.0,916.0" fill="none" stroke="#B4C4D5" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <rect x="795" y="220" width="330" height="112" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="960.0" y="267.04" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Logistics agent</text>
+  <text x="960.0" y="307.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">A2A service + MCP client</text>
+  <polyline points="960.0,332.0 960.0,916.0" fill="none" stroke="#B4C4D5" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <rect x="1175" y="220" width="330" height="112" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1340.0" y="267.04" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">MCP server</text>
+  <text x="1340.0" y="307.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Shipment tool</text>
+  <polyline points="1340.0,332.0 1340.0,916.0" fill="none" stroke="#B4C4D5" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <rect x="1555" y="220" width="330" height="112" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1720.0" y="267.04" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="700" text-anchor="middle">Tracking API</text>
+  <text x="1720.0" y="307.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">External service</text>
+  <polyline points="1720.0,332.0 1720.0,916.0" fill="none" stroke="#B4C4D5" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <polyline points="200.0,385.0 580.0,385.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="580.0,385.0 566.0,393.0 566.0,377.0" fill="#52657B" />
+  <text x="390.0" y="369.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Where is order #4821?</text>
+  <polyline points="580.0,465.0 960.0,465.0" fill="none" stroke="#172A43" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="960.0,465.0 946.0,473.0 946.0,457.0" fill="#172A43" />
+  <text x="770.0" y="449.82" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">A2A: delegate task</text>
+  <polyline points="960.0,545.0 1340.0,545.0" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1340.0,545.0 1326.0,553.0 1326.0,537.0" fill="#17754B" />
+  <text x="1150.0" y="529.82" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">MCP: tools/call</text>
+  <polyline points="1340.0,625.0 1720.0,625.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1720.0,625.0 1706.0,633.0 1706.0,617.0" fill="#52657B" />
+  <text x="1530.0" y="609.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Read tracking status</text>
+  <polyline points="1720.0,705.0 1340.0,705.0" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <polygon points="1340.0,705.0 1354.0,697.0 1354.0,713.0" fill="#52657B" />
+  <text x="1530.0" y="689.82" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">Tracking data</text>
+  <polyline points="1340.0,785.0 960.0,785.0" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <polygon points="960.0,785.0 974.0,777.0 974.0,793.0" fill="#17754B" />
+  <text x="1150.0" y="769.82" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">MCP: tool result</text>
+  <polyline points="960.0,865.0 580.0,865.0" fill="none" stroke="#172A43" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8" />
+  <polygon points="580.0,865.0 594.0,857.0 594.0,873.0" fill="#172A43" />
+  <text x="770.0" y="849.82" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="400" text-anchor="middle">A2A: task result</text>
+</svg>

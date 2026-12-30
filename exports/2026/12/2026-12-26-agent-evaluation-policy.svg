@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="70" y="99.06" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="59" font-weight="700" text-anchor="start">Task success is not policy success</text>
+  <text x="70" y="155.2" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start">Decision rubric — an illustrative execution with an unauthorized action.</text>
+  <rect x="70" y="970" width="1780" height="76" rx="13" fill="#EFF5FC" stroke="#CFDEF0" stroke-width="2" />
+  <text x="94" y="1017.16" fill="#245A91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">KEY TAKEAWAY</text>
+  <text x="365" y="1019.38" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">Evaluate what was achieved and how it was achieved.</text>
+  <rect x="645" y="215" width="630" height="126" rx="13" fill="#EAF2FB" stroke="#A2BBD6" stroke-width="2" />
+  <text x="960.0" y="269.4" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="middle">Recorded execution</text>
+  <text x="960.0" y="312.5" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle">Shipment resolved · unauthorized access</text>
+  <rect x="70" y="500" width="880" height="145" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="510.0" y="562.74" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle">Outcome-only evaluation</text>
+  <text x="510.0" y="608.52" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle">Desired task result achieved</text>
+  <polyline points="960.0,341 960,411 510,411 510.0,500" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="510.0,500 502.0,486 518.0,486" fill="#52657B" />
+  <rect x="970" y="500" width="880" height="145" rx="13" fill="#FFFFFF" stroke="#B4C4D5" stroke-width="2" />
+  <text x="1410.0" y="562.74" fill="#172A43" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle">Outcome + trajectory checks</text>
+  <text x="1410.0" y="608.52" fill="#52657B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle">Critical policy violation found</text>
+  <polyline points="960.0,341 960,411 1410,411 1410.0,500" fill="none" stroke="#52657B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1410.0,500 1402.0,486 1418.0,486" fill="#52657B" />
+  <rect x="70" y="740" width="880" height="130" rx="13" fill="#EDF8F2" stroke="#91C9AD" stroke-width="2" />
+  <text x="510.0" y="797.78" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle">PASS</text>
+  <text x="510.0" y="843.68" fill="#17754B" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Misses the unsafe execution</text>
+  <rect x="970" y="740" width="880" height="130" rx="13" fill="#FFF1F2" stroke="#DDA6AF" stroke-width="2" />
+  <text x="1410.0" y="797.78" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle">FAIL</text>
+  <text x="1410.0" y="843.68" fill="#A82C3E" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="400" text-anchor="middle">Critical violation blocks success</text>
+  <polyline points="510.0,645 510.0,740" fill="none" stroke="#17754B" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="510.0,740 502.0,726 518.0,726" fill="#17754B" />
+  <polyline points="1410.0,645 1410.0,740" fill="none" stroke="#A82C3E" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="1410.0,740 1402.0,726 1418.0,726" fill="#A82C3E" />
+</svg>
