@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="diagram" name="Architecture">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="item-1" value="Route decisions to the right workflow" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=59;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="39" width="1780" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="item-2" value="Illustrative activity flow — use the least complex path that meets requirements." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=30;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="123" width="1780" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EFF5FC;strokeColor=#CFDEF0;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="970" width="1780" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="item-3" value="KEY TAKEAWAY" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#245A91;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="989" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="item-4" value="Reason when necessary; execute deterministically when appropriate." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="986" width="1455" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="input" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="665" y="218" width="590" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="item-5" value="Customer request" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="685" y="230.5" width="550" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-6" value="Order status, complaint or unclear intent" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="685" y="281.5" width="550" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="router" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF7E6;strokeColor=#D8C080;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="390" width="690" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="item-7" value="Route by intent + evidence" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#956313;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="635" y="407.5" width="650" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-8" value="Rules or calibrated classifier" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#956313;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="635" y="458.5" width="650" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-9" edge="1" parent="1" source="input" target="router" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="routine" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="730" width="530" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="item-10" value="Deterministic workflow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="754.5" width="490" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11" value="Known routine request" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="805.5" width="490" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-12" edge="1" parent="1" source="router" target="routine" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#17754B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="620" />
+              <mxPoint x="335" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-13" value="Routine" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="655" width="360" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="complex" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="695" y="730" width="530" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="item-14" value="Reasoning LLM" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="715" y="754.5" width="490" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-15" value="Complex analysis needed" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="715" y="805.5" width="490" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16" edge="1" parent="1" source="router" target="complex" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-17" value="Complex" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="780" y="655" width="360" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="uncertain" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF7E6;strokeColor=#D8C080;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="730" width="530" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="item-18" value="Human review" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#956313;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="754.5" width="490" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-19" value="Uncertain or high-risk" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#956313;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="805.5" width="490" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-20" edge="1" parent="1" source="router" target="uncertain" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="620" />
+              <mxPoint x="1585" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="item-21" value="Uncertain" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1405" y="655" width="360" height="38" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

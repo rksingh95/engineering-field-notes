@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="diagram" name="Architecture">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="item-1" value="Same model. Different harness." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=59;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="39" width="1780" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="item-2" value="Controlled experiment — compare outcomes with fixed evaluation conditions." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=30;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="123" width="1780" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EFF5FC;strokeColor=#CFDEF0;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="970" width="1780" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="item-3" value="KEY TAKEAWAY" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#245A91;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="989" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="item-4" value="Improve the harness with evidence before upgrading the model." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="986" width="1455" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="input" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="600" y="213" width="720" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="item-5" value="Shared experimental controls" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="620" y="233.5" width="680" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-6" value="Same model, dataset and tool environment" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="620" y="284.5" width="680" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="525" width="880" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="item-7" value="Baseline harness" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=38;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="552.0" width="840" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="item-8" value="Existing context policy" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=28;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="607.0" width="840" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="item-9" edge="1" parent="1" source="input" target="baseline" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="430" />
+              <mxPoint x="510" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="candidate" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="970" y="525" width="880" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="item-10" value="Candidate harness" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=38;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="990" y="552.0" width="840" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11" value="Change only context policy" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=28;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="990" y="607.0" width="840" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="item-12" edge="1" parent="1" source="input" target="candidate" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="430" />
+              <mxPoint x="1410" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eval" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="788" width="920" height="137" as="geometry" />
+        </mxCell>
+        <mxCell id="item-13" value="Independent evaluation" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=37;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="812.0" width="880" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="item-14" value="Correctness · cost · latency · reliability" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="866.0" width="880" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="anchor-baseline" value="" style="shape=rectangle;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="700" y="788" width="0" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="item-15" edge="1" parent="1" source="baseline" target="anchor-baseline" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0.5;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="730" />
+              <mxPoint x="700" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="anchor-candidate" value="" style="shape=rectangle;fillColor=none;strokeColor=none;opacity=0;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="788" width="0" height="0" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16" edge="1" parent="1" source="candidate" target="anchor-candidate" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0.5;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1410" y="730" />
+              <mxPoint x="1220" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

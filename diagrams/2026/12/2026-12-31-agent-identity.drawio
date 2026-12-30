@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="agent-identity" name="Identity and runtime authorization">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Autonomy is not authority." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=62;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="38" width="1720" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Independent identities and runtime authorization for autonomous AI agents." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="123" width="1780" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="reqhead" value="Requesting workload" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="195" width="500" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gatehead" value="Runtime authorization boundary" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="655" y="195" width="700" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="outhead" value="Execution outcome" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="195" width="420" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#F8FAFC;strokeColor=#B4C4D5;strokeWidth=2;dashed=1;html=1;" vertex="1" parent="1">
+          <mxGeometry x="632" y="243" width="690" height="595" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-request" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="263" width="480" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-agent" value="Coding agent" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="276" width="434" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-identity" value="Identity: coding  ·  own token" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="324" width="434" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-policy" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="263" width="644" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-action" value="Create pull request" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=31;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="275" width="596" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-check" value="Token valid · PR permission granted" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="322" width="596" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-outcome" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="263" width="420" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-status" value="ALLOWED" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=21;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="270" width="374" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-out" value="Create pull request" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="297" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-detail" value="Git repository" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="335" width="374" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-to-gateway" edge="1" parent="1" source="coding-request" target="coding-policy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#52657B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="coding-result" edge="1" parent="1" source="coding-policy" target="coding-outcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#17754B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="review-request" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="404" width="480" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="review-agent" value="Review agent" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="417" width="434" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="review-identity" value="Identity: review  ·  own token" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="465" width="434" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="review-policy" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="404" width="644" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="review-action" value="Review pull request" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=31;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="416" width="596" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="review-check" value="Token valid · review permission granted" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="463" width="596" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="review-outcome" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="404" width="420" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="review-status" value="ALLOWED" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=21;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="411" width="374" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="review-out" value="Review pull request" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="438" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="review-detail" value="Git repository" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="476" width="374" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="review-to-gateway" edge="1" parent="1" source="review-request" target="review-policy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#52657B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="review-result" edge="1" parent="1" source="review-policy" target="review-outcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#17754B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-request" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="545" width="480" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-agent" value="Deployment agent" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="558" width="434" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-identity" value="Identity: deploy  ·  own token" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="606" width="434" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-policy" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="545" width="644" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-action" value="Deploy release" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=31;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="557" width="596" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-check" value="Valid token · scope + independent approval" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="604" width="596" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-outcome" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="545" width="420" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-status" value="ALLOWED" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=21;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="552" width="374" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-out" value="Deploy approved release" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="579" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-detail" value="Production" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="617" width="374" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-to-gateway" edge="1" parent="1" source="deploy-request" target="deploy-policy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#52657B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="deploy-result" edge="1" parent="1" source="deploy-policy" target="deploy-outcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#17754B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-request" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="686" width="480" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-agent" value="Coding agent" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="699" width="434" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-identity" value="Identity: coding  ·  own token" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="747" width="434" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-policy" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="655" y="686" width="644" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-action" value="Deploy release" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=31;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="698" width="596" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-check" value="Token valid · deploy permission absent" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="679" y="745" width="596" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-outcome" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#FFF1F2;strokeColor=#DDA6AF;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="686" width="420" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-status" value="× DENIED" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=21;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="693" width="374" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-out" value="Request terminated" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="720" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-detail" value="No production call" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#A82C3E;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1452" y="758" width="374" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-to-gateway" edge="1" parent="1" source="denied-request" target="denied-policy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#52657B;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="denied-result" edge="1" parent="1" source="denied-policy" target="denied-outcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#A82C3E;strokeWidth=4;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="Short-lived credentials. Deny by default. Audit each decision and execution outcome." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="862" width="1780" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="approval" value="Illustrative policy: no independent release approval means no production deployment." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="908" width="1780" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=9;absoluteArcSize=1;fillColor=#EFF5FC;strokeColor=#CFDEF0;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="970" width="1780" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="takeaway-label" value="KEY TAKEAWAY" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#245A91;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="985" width="260" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="takeaway" value="Give every agent its own identity, scoped permissions and audit trail." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="985" width="1450" height="46" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

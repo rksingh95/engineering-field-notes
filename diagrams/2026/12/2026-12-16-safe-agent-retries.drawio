@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="diagram" name="Architecture">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="item-1" value="AI agents: safe retries" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=59;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="39" width="1780" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="item-2" value="A lost refund response is not evidence that the payment operation failed." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=30;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="123" width="1780" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EFF5FC;strokeColor=#CFDEF0;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="970" width="1780" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="item-3" value="KEY TAKEAWAY" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#245A91;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="989" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="item-4" value="Retry the request, not the side effect." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="986" width="1455" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="redpanel" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#F6F8FB;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="203" width="880" height="705" as="geometry" />
+        </mxCell>
+        <mxCell id="item-5" value="WITHOUT IDEMPOTENCY" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="95" y="222" width="830" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="red1" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="300" width="770" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="item-6" value="Refund €49 succeeds" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=35;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="145" y="319.0" width="730" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="item-7" value="Response is lost" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="145" y="371.0" width="730" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="red2" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="487" width="770" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="item-8" value="Agent retries refund" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=35;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="145" y="506.0" width="730" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="item-9" value="No stable operation ID" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="145" y="558.0" width="730" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="denied3" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF1F2;strokeColor=#DDA6AF;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="685" width="770" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="item-10" value="Duplicate refund: €98 total" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=39;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="145" y="716.0" width="730" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11" value="Possible outcome" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#A82C3E;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="145" y="772.0" width="730" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="item-12" edge="1" parent="1" source="red1" target="red2" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-13" edge="1" parent="1" source="red2" target="denied3" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#A82C3E;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="greenpanel" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#F6F8FB;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="970" y="203" width="880" height="705" as="geometry" />
+        </mxCell>
+        <mxCell id="item-14" value="WITH IDEMPOTENCY" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=29;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="995" y="222" width="830" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="green1" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1025" y="300" width="770" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="item-15" value="Refund €49 succeeds" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=35;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="319.0" width="730" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16" value="Response is lost" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="371.0" width="730" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="green2" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1025" y="487" width="770" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="item-17" value="Agent retries refund" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=35;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="506.0" width="730" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="item-18" value="Same operation ID: refund-42" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="558.0" width="730" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="green3" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1025" y="685" width="770" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="item-19" value="Original result: €49 total" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=39;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="716.0" width="730" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="item-20" value="Same logical operation recognized" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1045" y="772.0" width="730" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="item-21" edge="1" parent="1" source="green1" target="green2" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-22" edge="1" parent="1" source="green2" target="green3" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#17754B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

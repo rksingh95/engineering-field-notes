@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="diagram" name="Architecture">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="item-1" value="Recover the workflow, not the failed Pod" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=59;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="39" width="1780" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="item-2" value="State and infrastructure topology — preserve workflow progress outside compute." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=30;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="123" width="1780" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EFF5FC;strokeColor=#CFDEF0;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="970" width="1780" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="item-3" value="KEY TAKEAWAY" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#245A91;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="989" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="item-4" value="Make state durable, execution replaceable, and side effects idempotent." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="986" width="1455" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="old" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="278" width="500" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="item-5" value="Worker / Pod A" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="305.5" width="460" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-6" value="Agent thread: order-4821" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="356.5" width="460" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="store" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFFFFF;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="710" y="278" width="500" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="item-7" value="Durable checkpoint" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="305.5" width="460" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-8" value="Thread state outside Pods" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="356.5" width="460" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="new" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="278" width="500" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="item-9" value="Replacement Pod B" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="305.5" width="460" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-10" value="Resume same thread" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="356.5" width="460" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11" edge="1" parent="1" source="old" target="store" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-12" edge="1" parent="1" source="store" target="new" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#17754B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-13" value="Persist" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=23;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="568" y="245" width="140" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="item-14" value="Restore" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=23;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="245" width="140" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="deniedold" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF1F2;strokeColor=#DDA6AF;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="610" width="500" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="item-15" value="Pod A fails" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="645.0" width="460" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16" value="Execution stops" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#A82C3E;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="696.0" width="460" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-17" edge="1" parent="1" source="old" target="deniedold" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#A82C3E;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gate" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF7E6;strokeColor=#D8C080;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="565" width="500" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="item-18" value="Idempotent operation" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#956313;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="595.0" width="460" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-19" value="Reuse stable operation ID" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#956313;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="646.0" width="460" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-20" edge="1" parent="1" source="new" target="gate" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#17754B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="780" width="500" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="item-21" value="External service" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="807.5" width="460" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="item-22" value="One intended side effect*" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=26;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="858.5" width="460" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="item-23" edge="1" parent="1" source="gate" target="result" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#17754B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-24" value="*Requires a correct service-side idempotency contract." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=28;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="839" width="1200" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-25" value="Checkpoint recovery alone does not ensure exactly-once execution." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="882" width="1200" height="33" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

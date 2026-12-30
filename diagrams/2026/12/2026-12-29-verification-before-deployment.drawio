@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="diagram" name="Architecture">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="item-1" value="Verify critical invariants before deployment" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=59;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="39" width="1780" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="item-2" value="Illustrative release pipeline — a passing test suite is not the final gate." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=30;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="123" width="1780" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EFF5FC;strokeColor=#CFDEF0;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="970" width="1780" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="item-3" value="KEY TAKEAWAY" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=24;fontColor=#245A91;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="94" y="989" width="260" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="item-4" value="Code generation proposes; independent verification builds trust." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=32;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="986" width="1455" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="gen" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EAF2FB;strokeColor=#A2BBD6;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="310" width="395" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="item-5" value="AI-generated" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=33;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="331.5" width="355" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-6" value="implementation" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=33;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="373.5" width="355" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-7" value="Payment workflow" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="423.5" width="355" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="tests" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#EDF8F2;strokeColor=#91C9AD;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="525" y="310" width="395" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="item-8" value="Functional tests" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=33;fontColor=#17754B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="545" y="352.5" width="355" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-9" value="PASS in this example" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#17754B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="545" y="402.5" width="355" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="invariant" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF1F2;strokeColor=#DDA6AF;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="310" width="395" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="item-10" value="Invariant check" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=33;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="352.5" width="355" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-11" value="Duplicate payment found" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#A82C3E;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="402.5" width="355" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="item-12" edge="1" parent="1" source="gen" target="tests" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#52657B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-13" edge="1" parent="1" source="tests" target="invariant" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#17754B;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="release" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#F6F8FB;strokeColor=#B4C4D5;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1435" y="310" width="415" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="item-14" value="Release approval" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=33;fontColor=#52657B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1455" y="352.5" width="375" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-15" value="NOT REACHED" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1455" y="402.5" width="375" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="denied" value="" style="rounded=1;arcSize=10;absoluteArcSize=1;fillColor=#FFF1F2;strokeColor=#DDA6AF;strokeWidth=2;dashed=0;html=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="680" width="395" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="item-16" value="× BLOCK RELEASE" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=33;fontColor=#A82C3E;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="709.5" width="355" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="item-17" value="Remediate and re-verify" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=25;fontColor=#A82C3E;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="759.5" width="355" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="item-18" edge="1" parent="1" source="invariant" target="denied" style="edgeStyle=segmentEdgeStyle;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#A82C3E;strokeWidth=4;dashed=0;endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="item-19" value="Tests check exercised cases." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=34;fontColor=#172A43;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="570" width="810" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="item-20" value="An invariant describes a required property." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="645" width="810" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="item-21" value="Proofs depend on the modeled assumptions." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="70" y="710" width="810" height="77" as="geometry" />
+        </mxCell>
+        <mxCell id="item-22" value="No bypass path" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Inter;fontSize=27;fontColor=#52657B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="506" width="410" height="45" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
