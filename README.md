@@ -11,7 +11,7 @@ Why autonomous workloads need separate identities, narrowly scoped permissions a
 
 ![Illustrative agent authorization flow](exports/2026/12/2026-12-31-agent-identity.svg)
 
-[Full article](articles/2026/12/2026-12-31-agent-identity.md) · [Editable draw.io source](diagrams/2026/12/2026-12-31-agent-identity.drawio) · [Briefing notes](briefings/2026/12/2026-12-30.md)
+[Full article](articles/2026/12/2026-12-31-agent-identity.md) · [Editable draw.io source](diagrams/2026/12/2026-12-31-agent-identity.drawio) · [Briefing notes](briefings/2026/12/2026-12-31.md)
 
 ## Article archive
 
