@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="64" y="96.72" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#172b41" text-anchor="start">Valid AI tool calls can still race</text>
+  <text x="64" y="159.74" font-family="Arial, sans-serif" font-size="36" font-weight="400" fill="#405e78" text-anchor="start">Two authorized reserve requests · One SKU · Five units available</text>
+  <text x="64" y="211.84" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="#738596" text-anchor="start">UML sequence  /  Inventory service workers and PostgreSQL · Illustrative</text>
+  <rect x="84" y="246" width="472" height="112" rx="12" fill="#f5f8fb" stroke="#405e78" stroke-width="2.5" />
+  <text x="320.0" y="296.92" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#172b41" text-anchor="middle">Worker A</text>
+  <text x="320.0" y="338.7" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#405e78" text-anchor="middle">Agent request: 4 units</text>
+  <line x1="320" y1="358" x2="320" y2="810" stroke="#738596" stroke-width="2" stroke-dasharray="10 8" id="lifeline_a" />
+  <rect x="724" y="246" width="472" height="112" rx="12" fill="#f5f8fb" stroke="#405e78" stroke-width="2.5" />
+  <text x="960.0" y="296.92" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#172b41" text-anchor="middle">PostgreSQL</text>
+  <text x="960.0" y="338.7" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#405e78" text-anchor="middle">Stock = 5 initially</text>
+  <line x1="960" y1="358" x2="960" y2="810" stroke="#738596" stroke-width="2" stroke-dasharray="10 8" id="lifeline_db" />
+  <rect x="1364" y="246" width="472" height="112" rx="12" fill="#f5f8fb" stroke="#405e78" stroke-width="2.5" />
+  <text x="1600.0" y="296.92" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#172b41" text-anchor="middle">Worker B</text>
+  <text x="1600.0" y="338.7" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#405e78" text-anchor="middle">Agent request: 4 units</text>
+  <line x1="1600" y1="358" x2="1600" y2="810" stroke="#738596" stroke-width="2" stroke-dasharray="10 8" id="lifeline_b" />
+  <line x1="320" y1="421" x2="947" y2="421" stroke="#405e78" stroke-width="3" id="update_a" />
+  <polygon points="960,421 945,414 945,428" fill="#405e78" />
+  <text x="640.0" y="404.56" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#405e78" text-anchor="middle">Reserve 4: guarded UPDATE</text>
+  <line x1="1600" y1="512" x2="973" y2="512" stroke="#405e78" stroke-width="3" id="update_b" />
+  <polygon points="960,512 975,505 975,519" fill="#405e78" />
+  <text x="1280.0" y="495.56" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#405e78" text-anchor="middle">Reserve 4: UPDATE waits</text>
+  <line x1="960" y1="638" x2="333" y2="638" stroke="#18784d" stroke-width="3" stroke-dasharray="10 8" id="commit_a" />
+  <polygon points="320,638 335,631 335,645" fill="#18784d" />
+  <text x="640.0" y="621.56" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#18784d" text-anchor="middle">1 row · commit succeeds</text>
+  <line x1="960" y1="783" x2="1587" y2="783" stroke="#b82735" stroke-width="3" stroke-dasharray="10 8" id="reject_b" />
+  <polygon points="1600,783 1585,776 1585,790" fill="#b82735" />
+  <text x="1280.0" y="766.56" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#b82735" text-anchor="middle">0 rows · reservation rejected</text>
+  <rect x="1000" y="550" width="520" height="57" rx="12" fill="#edf6f1" stroke="#8ab79f" stroke-width="2.5" />
+  <text x="1260.0" y="588.7" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#18784d" text-anchor="middle">A commits: stock now 1</text>
+  <rect x="1000" y="650" width="520" height="57" rx="12" fill="#f2f5f8" stroke="#9aabb9" stroke-width="2.5" />
+  <text x="1260.0" y="688.7" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#405e78" text-anchor="middle">B rechecks: 1 &lt; 4</text>
+  <rect x="84" y="814" width="472" height="104" rx="12" fill="#edf6f1" stroke="#18784d" stroke-width="2.5" />
+  <text x="320.0" y="858.24" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#18784d" text-anchor="middle">RESERVED</text>
+  <text x="320.0" y="897.2" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#18784d" text-anchor="middle">4 units allocated</text>
+  <rect x="724" y="814" width="472" height="104" rx="12" fill="#f5f8fb" stroke="#405e78" stroke-width="2.5" />
+  <text x="960.0" y="858.24" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#172b41" text-anchor="middle">1 UNIT LEFT</text>
+  <text x="960.0" y="897.2" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#405e78" text-anchor="middle">Invariant preserved</text>
+  <rect x="1364" y="814" width="472" height="104" rx="12" fill="#fff2f3" stroke="#b82735" stroke-width="2.5" />
+  <text x="1600.0" y="858.24" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#b82735" text-anchor="middle">NOT RESERVED</text>
+  <text x="1600.0" y="897.2" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#b82735" text-anchor="middle">No stock change</text>
+  <rect x="64" y="951" width="1792" height="85" rx="12" fill="#eef4f8" stroke="#9aabb9" stroke-width="2.5" />
+  <text x="960.0" y="1006.76" font-family="Arial, sans-serif" font-size="39" font-weight="700" fill="#172b41" text-anchor="middle">Key takeaway: Check changing business conditions atomically with the write.</text>
+</svg>

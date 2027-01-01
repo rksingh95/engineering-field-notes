@@ -6,12 +6,12 @@ New daily editions pair a concise daily-interest briefing with a deeper, source-
 
 ## Latest article
 
-**[Autonomy is not authority: giving AI agents their own identities](articles/2026/12/2026-12-31-agent-identity.md)** — 31 December 2026  
-Why autonomous workloads need separate identities, narrowly scoped permissions and runtime authorization.
+**[Valid AI tool calls can still race](articles/2027/01/2027-01-01-atomic-agent-tool-execution.md)** — 1 January 2027  
+Why valid, authorized tool requests still need transactional business invariants.
 
-![Illustrative agent authorization flow](exports/2026/12/2026-12-31-agent-identity.svg)
+![Illustrative concurrent inventory reservation sequence](exports/2027/01/2027-01-01-atomic-agent-tool-execution.svg)
 
-[Full article](articles/2026/12/2026-12-31-agent-identity.md) · [Editable draw.io source](diagrams/2026/12/2026-12-31-agent-identity.drawio) · [Briefing notes](briefings/2026/12/2026-12-31.md)
+[Full article](articles/2027/01/2027-01-01-atomic-agent-tool-execution.md) · [Editable draw.io source](diagrams/2027/01/2027-01-01-atomic-agent-tool-execution.drawio) · [Briefing notes](briefings/2027/01/2027-01-01.md)
 
 ## Article archive
 
@@ -19,6 +19,7 @@ Historical entries use the date of the prepared or intended social post, not an 
 
 | Date | Article | Topic | Diagram |
 |---|---|---|---|
+| 2027-01-01 | [Valid AI tool calls can still race](articles/2027/01/2027-01-01-atomic-agent-tool-execution.md) | Transactional invariants | [Draw.io](diagrams/2027/01/2027-01-01-atomic-agent-tool-execution.drawio) · [SVG](exports/2027/01/2027-01-01-atomic-agent-tool-execution.svg) |
 | 2026-12-31 | [Autonomy is not authority: giving AI agents their own identities](articles/2026/12/2026-12-31-agent-identity.md) | Agent security | [Draw.io](diagrams/2026/12/2026-12-31-agent-identity.drawio) · [SVG](exports/2026/12/2026-12-31-agent-identity.svg) |
 | 2026-12-30 | [Task completed. Engineering still failed.](articles/2026/12/2026-12-30-engineering-quality-gates.md) | Software architecture | [Draw.io](diagrams/2026/12/2026-12-30-engineering-quality-gates.drawio) · [SVG](exports/2026/12/2026-12-30-engineering-quality-gates.svg) |
 | 2026-12-29 | [Generating code is not proving correctness](articles/2026/12/2026-12-29-verification-before-deployment.md) | Software factory | [Draw.io](diagrams/2026/12/2026-12-29-verification-before-deployment.drawio) · [SVG](exports/2026/12/2026-12-29-verification-before-deployment.svg) |
