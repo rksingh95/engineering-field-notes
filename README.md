@@ -8,12 +8,12 @@ New daily editions pair a concise daily-interest briefing with a deeper, source-
 
 ## Latest article
 
-**[Valid AI tool calls can still race](articles/2027/01/2027-01-01-atomic-agent-tool-execution.md)** — 1 January 2027  
-Why valid, authorized tool requests still need transactional business invariants.
+**[Your AI agent's telemetry is also a security boundary](articles/2027/01/2027-01-02-privacy-preserving-agent-telemetry.md)** — 2 January 2027  
+Why AI observability needs a privacy-preserving data-release boundary.
 
-![Illustrative concurrent inventory reservation sequence](exports/2027/01/2027-01-01-atomic-agent-tool-execution.svg)
+![Illustrative privacy-preserving agent telemetry data flow](exports/2027/01/2027-01-02-privacy-preserving-agent-telemetry.svg)
 
-[Full article](articles/2027/01/2027-01-01-atomic-agent-tool-execution.md) · [Editable draw.io source](diagrams/2027/01/2027-01-01-atomic-agent-tool-execution.drawio) · [Briefing notes](briefings/2027/01/2027-01-01.md)
+[Full article](articles/2027/01/2027-01-02-privacy-preserving-agent-telemetry.md) · [Editable draw.io source](diagrams/2027/01/2027-01-02-privacy-preserving-agent-telemetry.drawio) · [Briefing notes](briefings/2027/01/2027-01-02.md)
 
 ## Article archive
 
@@ -21,6 +21,7 @@ Historical entries use the date of the prepared or intended social post, not an 
 
 | Date | Article | Topic | Diagram |
 |---|---|---|---|
+| 2027-01-02 | [Your AI agent's telemetry is also a security boundary](articles/2027/01/2027-01-02-privacy-preserving-agent-telemetry.md) | Agent observability and privacy | [Draw.io](diagrams/2027/01/2027-01-02-privacy-preserving-agent-telemetry.drawio) · [SVG](exports/2027/01/2027-01-02-privacy-preserving-agent-telemetry.svg) |
 | 2027-01-01 | [Valid AI tool calls can still race](articles/2027/01/2027-01-01-atomic-agent-tool-execution.md) | Transactional invariants | [Draw.io](diagrams/2027/01/2027-01-01-atomic-agent-tool-execution.drawio) · [SVG](exports/2027/01/2027-01-01-atomic-agent-tool-execution.svg) |
 | 2026-12-31 | [Autonomy is not authority: giving AI agents their own identities](articles/2026/12/2026-12-31-agent-identity.md) | Agent security | [Draw.io](diagrams/2026/12/2026-12-31-agent-identity.drawio) · [SVG](exports/2026/12/2026-12-31-agent-identity.svg) |
 | 2026-12-30 | [Task completed. Engineering still failed.](articles/2026/12/2026-12-30-engineering-quality-gates.md) | Software architecture | [Draw.io](diagrams/2026/12/2026-12-30-engineering-quality-gates.drawio) · [SVG](exports/2026/12/2026-12-30-engineering-quality-gates.svg) |

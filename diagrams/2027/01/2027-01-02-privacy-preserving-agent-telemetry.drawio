@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Telemetry data flow">
+    <mxGraphModel dx="1920" dy="1080" grid="0" page="1" pageScale="1" pageWidth="1920" pageHeight="1080">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" value="Your AI agent's telemetry is a security boundary" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=55;fontColor=#172b41;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="64" y="35" width="1792" height="85" />
+        </mxCell>
+        <mxCell id="subtitle" value="Support agent example · Minimize at source, enforce before external export" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=34;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="64" y="124" width="1792" height="54" />
+        </mxCell>
+        <mxCell id="zone" value="" style="rounded=1;arcSize=8;html=0;fillColor=#ffffff;strokeColor=#93a5b4;strokeWidth=2.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="64" y="220" width="1304" height="678" />
+        </mxCell>
+        <mxCell id="boundary" value="TRUSTED APPLICATION &amp; TELEMETRY NETWORK" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#405e78;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="94" y="239" width="1240" height="50" />
+        </mxCell>
+        <mxCell id="external" value="EXTERNAL VENDOR" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#738596;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1435" y="239" width="430" height="50" />
+        </mxCell>
+        <mxCell id="agent" value="" style="rounded=1;arcSize=8;html=0;fillColor=#f5f8fb;strokeColor=#405e78;strokeWidth=2.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="110" y="340" width="400" height="210" />
+        </mxCell>
+        <mxCell id="agentname" value="Agent SDK" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=42;fontColor=#172b41;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="120" y="354" width="380" height="55" />
+        </mxCell>
+        <mxCell id="agent1" value="Content capture off" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="120" y="419" width="380" height="44" />
+        </mxCell>
+        <mxCell id="agent2" value="Fixed span names" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="120" y="468" width="380" height="44" />
+        </mxCell>
+        <mxCell id="gate" value="" style="rounded=1;arcSize=8;html=0;fillColor=#f5f8fb;strokeColor=#405e78;strokeWidth=2.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="340" width="535" height="210" />
+        </mxCell>
+        <mxCell id="gatename" value="Private collector" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=42;fontColor=#172b41;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="354" width="515" height="55" />
+        </mxCell>
+        <mxCell id="gate1" value="Allowlist fields + values" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="418" width="515" height="44" />
+        </mxCell>
+        <mxCell id="gate2" value="Validate entire record" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="467" width="515" height="44" />
+        </mxCell>
+        <mxCell id="vendor" value="" style="rounded=1;arcSize=8;html=0;fillColor=#edf6f1;strokeColor=#18784d;strokeWidth=2.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1460" y="340" width="390" height="210" />
+        </mxCell>
+        <mxCell id="vendorname" value="Telemetry backend" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=35;fontColor=#18784d;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1470" y="354" width="370" height="55" />
+        </mxCell>
+        <mxCell id="vendor1" value="Duration · tokens" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#18784d;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1470" y="420" width="370" height="43" />
+        </mxCell>
+        <mxCell id="vendor2" value="Outcome codes" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#18784d;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1470" y="468" width="370" height="43" />
+        </mxCell>
+        <mxCell id="candidate" value="" style="edgeStyle=none;html=0;strokeColor=#405e78;strokeWidth=4;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" source="agent" target="gate" parent="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="candidate1" value="Candidate" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#405e78;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="512" y="355" width="180" height="40" />
+        </mxCell>
+        <mxCell id="candidate2" value="telemetry" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#405e78;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="512" y="393" width="180" height="40" />
+        </mxCell>
+        <mxCell id="approved" value="" style="edgeStyle=none;html=0;strokeColor=#18784d;strokeWidth=4;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" source="gate" target="vendor" parent="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="label_backing" value="" style="fillColor=#ffffff;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1245" y="350" width="202" height="83" />
+        </mxCell>
+        <mxCell id="approved1" value="Approved" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#18784d;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1240" y="355" width="213" height="40" />
+        </mxCell>
+        <mxCell id="approved2" value="record only" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=28;fontColor=#18784d;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1240" y="393" width="213" height="40" />
+        </mxCell>
+        <mxCell id="example" value="" style="rounded=1;arcSize=8;html=0;fillColor=#f7f9fb;strokeColor=#99aabc;strokeWidth=2.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="110" y="660" width="490" height="180" />
+        </mxCell>
+        <mxCell id="ex_title" value="Example: unexpected title" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#172b41;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="125" y="673" width="460" height="48" />
+        </mxCell>
+        <mxCell id="ex1" value="May contain private text" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="125" y="724" width="460" height="44" />
+        </mxCell>
+        <mxCell id="ex2" value="Remove before export" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#405e78;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="125" y="775" width="460" height="42" />
+        </mxCell>
+        <mxCell id="drop" value="" style="rounded=1;arcSize=8;html=0;fillColor=#fff2f3;strokeColor=#b82735;strokeWidth=2.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="735" y="700" width="465" height="140" />
+        </mxCell>
+        <mxCell id="drop_name" value="DROP RECORD" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=38;fontColor=#b82735;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="745" y="710" width="445" height="53" />
+        </mxCell>
+        <mxCell id="drop_desc" value="No external export" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#b82735;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="745" y="767" width="445" height="48" />
+        </mxCell>
+        <mxCell id="deny" value="" style="edgeStyle=none;html=0;strokeColor=#b82735;strokeWidth=4;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" source="gate" target="drop" parent="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="deny1" value="Cannot sanitize" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#b82735;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="988" y="578" width="335" height="43" />
+        </mxCell>
+        <mxCell id="deny2" value="or policy fails" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#b82735;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="988" y="620" width="335" height="43" />
+        </mxCell>
+        <mxCell id="outside_note" value="No direct exporter bypass" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#738596;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1425" y="650" width="455" height="50" />
+        </mxCell>
+        <mxCell id="outside_note2" value="No raw content queue" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#738596;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1425" y="705" width="455" height="48" />
+        </mxCell>
+        <mxCell id="footer" value="" style="rounded=1;arcSize=8;html=0;fillColor=#eef4f8;strokeColor=#99aabb;strokeWidth=2.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="64" y="940" width="1792" height="92" />
+        </mxCell>
+        <mxCell id="takeaway" value="Key takeaway: Validate telemetry before it crosses the trust boundary." style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=39;fontColor=#172b41;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="84" y="950" width="1752" height="70" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
