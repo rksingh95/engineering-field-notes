@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="white" />
+  <text x="64" y="96.2" font-family="Arial, sans-serif" font-size="55" font-weight="700" fill="#172b41" text-anchor="start">Your monitoring tool doesn't need the title</text>
+  <text x="64" y="162.56" font-family="Arial, sans-serif" font-size="34" font-weight="400" fill="#405e78" text-anchor="start">Let the numbers out. Keep the words in.</text>
+  <rect x="64" y="220" width="1304" height="678" rx="12" fill="#ffffff" stroke="#93a5b4" stroke-width="2.5" stroke-dasharray="12 9" />
+  <text x="94" y="273.86" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#405e78" text-anchor="start">YOUR SIDE</text>
+  <text x="1650.0" y="273.86" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#738596" text-anchor="middle">SOMEBODY ELSE</text>
+  <rect x="110" y="340" width="400" height="210" rx="12" fill="#f5f8fb" stroke="#405e78" stroke-width="2.5" />
+  <text x="310.0" y="395.78" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#172b41" text-anchor="middle">Your agent</text>
+  <text x="310.0" y="451.88" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#405e78" text-anchor="middle">Prompt logging off</text>
+  <text x="310.0" y="500.88" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#405e78" text-anchor="middle">Fixed names only</text>
+  <rect x="700" y="340" width="535" height="210" rx="12" fill="#f5f8fb" stroke="#405e78" stroke-width="2.5" />
+  <text x="967.5" y="395.78" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#172b41" text-anchor="middle">Your filter</text>
+  <text x="967.5" y="450.88" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#405e78" text-anchor="middle">Is this field on the list?</text>
+  <text x="967.5" y="499.88" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#405e78" text-anchor="middle">Does the value look right?</text>
+  <rect x="1460" y="340" width="390" height="210" rx="12" fill="#edf6f1" stroke="#18784d" stroke-width="2.5" />
+  <text x="1655.0" y="393.4" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#18784d" text-anchor="middle">Monitoring tool</text>
+  <text x="1655.0" y="451.7" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#18784d" text-anchor="middle">Time · tokens</text>
+  <text x="1655.0" y="499.7" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="#18784d" text-anchor="middle">Worked or not</text>
+  <line x1="510" y1="445" x2="687" y2="445" stroke="#405e78" stroke-width="4" />
+  <polygon points="700,445 684,437 684,453" fill="#405e78" />
+  <text x="602.0" y="384.52" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#405e78" text-anchor="middle">Everything</text>
+  <text x="602.0" y="422.52" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#405e78" text-anchor="middle">it records</text>
+  <line x1="1235" y1="445" x2="1447" y2="445" stroke="#18784d" stroke-width="4" />
+  <polygon points="1460,445 1444,437 1444,453" fill="#18784d" />
+  <rect x="1245" y="350" width="202" height="83" fill="white" />
+  <text x="1346.5" y="384.52" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#18784d" text-anchor="middle">Only what</text>
+  <text x="1346.5" y="422.52" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#18784d" text-anchor="middle">is on the list</text>
+  <rect x="110" y="660" width="490" height="180" rx="12" fill="#f7f9fb" stroke="#99aabc" stroke-width="2.5" />
+  <text x="355.0" y="707.88" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172b41" text-anchor="middle">A chat title</text>
+  <text x="355.0" y="755.86" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="#405e78" text-anchor="middle">"Anna wants to cancel"</text>
+  <text x="355.0" y="805.86" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="#405e78" text-anchor="middle">Stays here</text>
+  <rect x="735" y="700" width="465" height="140" rx="12" fill="#fff2f3" stroke="#b82735" stroke-width="2.5" />
+  <text x="967.5" y="749.42" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#b82735" text-anchor="middle">THROW IT AWAY</text>
+  <text x="967.5" y="801.88" font-family="Arial, sans-serif" font-size="32" font-weight="400" fill="#b82735" text-anchor="middle">Nothing leaves</text>
+  <line x1="967.5" y1="550" x2="967.5" y2="687" stroke="#b82735" stroke-width="4" />
+  <polygon points="967.5,700 959.5,684 975.5,684" fill="#b82735" />
+  <text x="988" y="609.36" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#b82735" text-anchor="start">Something</text>
+  <text x="988" y="651.36" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#b82735" text-anchor="start">looks wrong</text>
+  <text x="1652.5" y="684.86" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#738596" text-anchor="middle">No way around the filter</text>
+  <text x="1652.5" y="738.86" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="#738596" text-anchor="middle">No copy kept on the side</text>
+  <rect x="64" y="940" width="1792" height="92" rx="12" fill="#eef4f8" stroke="#99aabb" stroke-width="2.5" />
+  <text x="960.0" y="998.26" font-family="Arial, sans-serif" font-size="39" font-weight="700" fill="#172b41" text-anchor="middle">Check what leaves, not only what you log.</text>
+</svg>

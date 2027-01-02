@@ -43,8 +43,11 @@ Historical entries use the date of the prepared or intended social post, not an 
 - `diagrams/` — native editable draw.io documents.
 - `exports/` — rendered SVG or PNG graphics for articles and social posts.
 - `social/` — LinkedIn, Threads and X drafts; not publication records.
+- `substack/` — the final version of each article as published on Substack, with its diagram and social posts.
 - `templates/` — article and editorial guidance.
 - `scripts/` — deterministic diagram generators and structural validation.
+
+Runnable code for the articles lives in [field-notes-code](https://github.com/rksingh95/field-notes-code).
 
 Read the [editorial and diagram standards](templates/EDITORIAL.md) for the workflow, and the [article template](templates/ARTICLE.md) for the expected structure.
 
