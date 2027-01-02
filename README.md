@@ -2,7 +2,7 @@
 
 A daily technical journal on reliable AI agents, software architecture, distributed systems, Python, cloud infrastructure and practical engineering leadership.
 
-**A short engineering article every day, and a runnable failure lab every Tuesday:** [subscribe on Substack](https://imsikarwarrahul.substack.com)
+**A short engineering article every day, and a runnable failure lab every Tuesday:** [subscribe on Substack](https://engfieldnotes.substack.com)
 
 New daily editions pair a concise daily-interest briefing with a deeper, source-backed engineering article. The historical archive contains standalone articles. The diagrams are designed for technical clarity, and their native draw.io files remain editable.
 
